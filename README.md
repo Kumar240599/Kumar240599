@@ -5,7 +5,7 @@
 🏆 AWS Certified Solutions Architect – Associate | Microsoft DP-700 (Fabric Data Engineer Associate)
 
 ## 🚀 About Me
-I'm a Data Engineer with 5+ years of experience building cloud-native ETL/ELT pipelines and regulatory data platforms across AWS and Azure.
+I'm a Data   Analytics Engineer with 5+ years of experience building cloud-native ETL/ELT pipelines and regulatory data platforms across AWS and Azure.
 At JPMorgan Chase, I work on an AWS-native regulatory reporting pipeline — ingesting data via CDC, validating it with Great Expectations, transforming at scale with PySpark on EMR, and orchestrating 18+ DAGs on Managed Airflow (MWAA) with a 99.6% SLA.
 Previously at Cognizant(client: Anthem Inc.), I built healthcare data pipelines on Azure (ADF, Snowflake, dbt) supporting HIPAA-compliant reporting, and earlier at SoftAge Group, I worked on Informatica IICS pipelines integrating Oracle HCM Cloud.
 I enjoy working across the full data stack — from raw ingestion and CDC, through validation and transformation, to governed, query-ready data in the warehouse.
